@@ -36,6 +36,23 @@ Free to use in the browser, no sign-up.
 
 Also here: [LangFlow](https://github.com/svenwillrich-hub/lang-flow), self-hosted transcription and translation with local AI models.
 
+### Projects
+
+Small, tested and documented. Each README shows measured results and names the limits.
+
+| Area | Project | What it shows |
+|---|---|---|
+| **AI & MCP** | [mcda-mcp](https://github.com/svenwillrich-hub/mcda-mcp) | MCP server that gives Claude a proper method for decisions, with a robustness test |
+| | [ask-your-data](https://github.com/svenwillrich-hub/ask-your-data) | Questions in plain language on governed metrics, without letting the model write SQL |
+| **Optimisation** | [urban-evrp](https://github.com/svenwillrich-hub/urban-evrp) | Routes for electric vans whose range depends on the load, based on my master's thesis |
+| | [tsp-lab](https://github.com/svenwillrich-hub/tsp-lab) | Six Traveling Salesman algorithms racing live in the browser |
+| | [portfolio-optimizer](https://github.com/svenwillrich-hub/portfolio-optimizer) | Which use cases first, with limited budget and people |
+| **Data** | [churn-end-to-end](https://github.com/svenwillrich-hub/churn-end-to-end) | From messy data to an API, judged by profit instead of accuracy |
+| | [golden-record](https://github.com/svenwillrich-hub/golden-record) | Finds duplicate customers and merges them with full lineage |
+| **Engineering** | [booking-service](https://github.com/svenwillrich-hub/booking-service) | Appointment API that never double-books, in Java with Spring Boot and PostgreSQL |
+
+Forks with my own additions: [PyVRP](https://github.com/svenwillrich-hub/PyVRP/blob/main/notebooks/limited_range.ipynb), a notebook on electric vans with limited range, and [datacontract-cli](https://github.com/svenwillrich-hub/datacontract-cli/tree/main/examples/data-product), a complete contract for a master data product.
+
 ### Books
 
 - **Conversational Analytics: Democratizing Data-Driven Decisions with Generative AI**, Apress (forthcoming, 2027)
