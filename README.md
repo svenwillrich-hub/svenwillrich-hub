@@ -5,7 +5,7 @@
 <table>
 <tr><td><b>Role</b></td><td>Data &amp; AI Leader at valantic, leading my own unit</td></tr>
 <tr><td><b>Experience</b></td><td>15+ years in data &amp; AI, 40+ data &amp; AI projects</td></tr>
-<tr><td><b>Focus</b></td><td>Putting data &amp; AI into operation: strategy, platforms, GenAI, governance, enablement</td></tr>
+<tr><td><b>Focus</b></td><td>Putting data &amp; AI into operation: strategy, platforms, GenAI, agents and MCP, governance, enablement</td></tr>
 <tr><td><b>Education</b></td><td>Dr. rer. pol. (KIT); M.Sc. (FU Berlin) and B.Sc. (HTW Berlin) in business informatics</td></tr>
 <tr><td><b>Teaching</b></td><td>Trainer at Haufe Akademie, lecturer at HTW Berlin until 2026</td></tr>
 <tr><td><b>Publications</b></td><td>12+, including three published books and a fourth due in 2027</td></tr>
@@ -24,6 +24,20 @@ My passion for software engineering led me to business informatics, and I still 
 | **Scale** | Rollout, platform operations, data & AI governance, EU AI Act |
 | **Enable** | Workshops, seminars, AI training, keynotes |
 
+### MCP and AI agents
+
+Agents become useful when they reach real systems, and risky at the same moment. These projects cover both sides: what an agent may do, what it did, and where the data goes. All are small, tested and run without a cloud account.
+
+| Question | Project | Answer |
+|---|---|---|
+| Where may the data go? | [sovereign-agent](https://github.com/svenwillrich-hub/sovereign-agent) | An agent that switches to your own model as soon as it reads something confidential |
+| What may an agent do? | [mcp-guard](https://github.com/svenwillrich-hub/mcp-guard) | Policy gateway with approvals, pinned tool definitions, redaction and an audit log |
+| What did it do? | [agent-flight-recorder](https://github.com/svenwillrich-hub/agent-flight-recorder) | Records every tool call, explains what went wrong and replays it in tests |
+| Is the server any good? | [mcp-scorecard](https://github.com/svenwillrich-hub/mcp-scorecard) | Checks tool design, token cost and suspicious descriptions |
+| How does it know our documents? | [sovereign-rag-mcp](https://github.com/svenwillrich-hub/sovereign-rag-mcp) | Private document search with access rights and checked quotes |
+| How does it decide? | [mcda-mcp](https://github.com/svenwillrich-hub/mcda-mcp) | A proper decision method for Claude and others, with a robustness test |
+| How does it read our numbers? | [ask-your-data](https://github.com/svenwillrich-hub/ask-your-data) | Plain-language questions on governed metrics, without letting the model write SQL |
+
 ### Tools
 
 Free to use in the browser, no sign-up.
@@ -36,14 +50,10 @@ Free to use in the browser, no sign-up.
 
 Also here: [LangFlow](https://github.com/svenwillrich-hub/lang-flow), self-hosted transcription and translation with local AI models.
 
-### Projects
-
-Small, tested and documented. Each README shows measured results and names the limits.
+### Data, optimisation and engineering
 
 | Area | Project | What it shows |
 |---|---|---|
-| **AI & MCP** | [mcda-mcp](https://github.com/svenwillrich-hub/mcda-mcp) | MCP server that gives Claude a proper method for decisions, with a robustness test |
-| | [ask-your-data](https://github.com/svenwillrich-hub/ask-your-data) | Questions in plain language on governed metrics, without letting the model write SQL |
 | **Optimisation** | [urban-evrp](https://github.com/svenwillrich-hub/urban-evrp) | Routes for electric vans whose range depends on the load, based on my master's thesis |
 | | [tsp-lab](https://github.com/svenwillrich-hub/tsp-lab) | Six Traveling Salesman algorithms racing live in the browser |
 | | [portfolio-optimizer](https://github.com/svenwillrich-hub/portfolio-optimizer) | Which use cases first, with limited budget and people |
