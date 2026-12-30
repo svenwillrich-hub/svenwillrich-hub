@@ -40,13 +40,13 @@ Agents become useful when they reach real systems, and risky at the same moment.
 
 ### Tools
 
-Free to use in the browser, no sign-up.
+Free to use in the browser, no sign-up. Plainboard is the exception: my board is for invited guests, but you can host your own.
 
 | Tool | What it does | |
 |---|---|---|
 | **Multi-Criteria Decision Analysis** | Weight criteria, score alternatives and test the result with sensitivity analysis and Monte Carlo simulation | [Open](https://svenwillrich.de/mcda/) · [Code](https://github.com/svenwillrich-hub/mcda) |
-| **Use Case Management** | Capture data & AI use cases, score them by value and feasibility, and link them to data products and source systems | [Open](https://svenwillrich.de/usecasemgmt/) · [Code](https://github.com/svenwillrich-hub/UseCaseMgmt) |
 | **Data & AI Maturity Check** | Rate five capabilities on four levels, today and target, and get a starting point | [Open](https://svenwillrich.de/maturity/) |
+| **Plainboard** | Self-hosted whiteboard for workshops with sticky notes, voting and a timer. Guests join by link, AI assistants through MCP | [Open](https://board.svenwillrich.de/) · [Code](https://github.com/svenwillrich-hub/plainboard) |
 
 Also here: [LangFlow](https://github.com/svenwillrich-hub/lang-flow), self-hosted transcription and translation with local AI models.
 
